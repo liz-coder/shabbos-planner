@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1 id="site-name">My Shabbos Planner</h1>
+        <button id="menu-button">&#9776;</button>
+        <nav>
+            <a href="index.html">🏠 Home</a>
+            <a href="about.html">ℹ️ About</a>
+            <a href="menus.html">🍽️ Menus</a>
+            <a href="contact.html">✉️ Contact</a>
+        </nav>
+    </header>
+    <h2>Contact</h2>
+    <form action="/contact" method="post">
+        <div class="row">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div class="row">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="row">
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+        </div>
+        <input type="submit" value="Send" id="submit-button">
+    </form>
+    <footer>
+        <p>My Shabbos Planner 2026 - Good Shabbos!</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
